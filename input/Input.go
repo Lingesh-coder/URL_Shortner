@@ -1,4 +1,5 @@
 package input
+
 import (
 	"bufio"
 	"fmt"
@@ -8,6 +9,7 @@ import (
 	ds "url/dss"
 	er "url/errors"
 )
+
 func Get_URL() {
 	fmt.Println("Enter the URL:")
 	ss := bufio.NewReader(os.Stdin)
@@ -35,6 +37,7 @@ func Get_URL() {
 		fmt.Println("Shortened URL is:", ds.LongUrl[s])
 		return
 	}
+	
 outer:
 	for {
 		fmt.Println("1. Enter 1 to get a custom URL\n2. Enter 2 to get a random and short URL")
