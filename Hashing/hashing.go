@@ -1,10 +1,8 @@
 package hashing
-
 import (
 	"math/rand"
 	ds "url/dss"
 )
-
 func Hash() string {
 	shortUrlString := ""
 	
@@ -18,9 +16,7 @@ func Hash() string {
 			shortUrlString += string(rune(rand.Intn(10) + '0'))
 		}
 	}
-	
 	shortUrlString = "test.com/" + shortUrlString
-	
 	if _,kk := ds.ShortUrl[shortUrlString];kk{
 		
 		Hash()
