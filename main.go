@@ -30,6 +30,7 @@ outer:
 		case 4:
 			fmt.Println("Exiting...")
 			break outer
+			
 		default:
 			fmt.Println("Enter only 1 to 4. Try again!!")
 		}
