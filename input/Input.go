@@ -46,7 +46,6 @@ outer:
 			continue
 		}
 		switch b {
-			
 		case 1:
 			fmt.Println("Enter alias. Not the entire link again")
 			er, _ := ss.ReadString('\n')
