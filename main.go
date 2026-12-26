@@ -27,6 +27,7 @@ outer:
 			} else {
 				fmt.Println(xd)
 			}
+			
 		case 4:
 			fmt.Println("Exiting...")
 			break outer
