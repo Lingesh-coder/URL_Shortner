@@ -6,7 +6,7 @@ import (
 func Hash() string {
 	shortUrlString := ""
 	for i := 0; i < ds.Size; i++ {
-		switch i % 3 {
+		switch i%3 {
 		case 1:
 			shortUrlString += string(rune(rand.Intn(26) + 'A'))
 		case 2:
