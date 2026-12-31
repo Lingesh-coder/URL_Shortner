@@ -1,4 +1,5 @@
 package input
+
 import (
 	"bufio"
 	"fmt"
